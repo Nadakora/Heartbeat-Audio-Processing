@@ -45,7 +45,7 @@ Users can control the heartbeat speed, add artificial noise, apply noise reducti
 
 ## 5. Project Structure
 
-
+```text
 Heartbeat_Audio_Processing/
 │
 ├── app.py
@@ -57,15 +57,15 @@ Heartbeat_Audio_Processing/
 ├── data/
 │
 └── venv/
-
+```
 
 ## 6. Installation
 
 Install the required Python libraries:
 
-
+```bash
 pip install numpy pandas scipy matplotlib plotly streamlit
-
+```
 
 ## 7. How to Run the Project
 
@@ -73,15 +73,15 @@ Open the project folder in VS Code.
 
 Activate the virtual environment:
 
-powershell
+```powershell
 .\venv\Scripts\Activate.ps1
-
+```
 
 Run the Streamlit application:
 
-
+```bash
 python -m streamlit run app.py
-
+```
 
 The application will open in your web browser.
 
